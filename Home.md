@@ -1,4 +1,3 @@
-# Home
 ## Overview:
 Cell Checker is an open-source data validation framework designed to help QA teams transition from manual to automated testing. It supports easy configuration and integration with various data sources.
 
